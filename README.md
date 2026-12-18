@@ -1,24 +1,24 @@
-# 🪙 Crypto Prices in INR (Updated: 2026-12-18 03:39:31)
+# 🪙 Crypto Prices in INR (Updated: 2026-12-18 11:53:07)
 
 | Logo | Symbol | Name       | Price (INR) | Est. High | Est. Low | Gross Profit | Fees | Net Profit | ROI % |
 |------|--------|------------|-------------|-----------|----------|---------------|------|-------------|--------|
-| ![](https://coin-images.coingecko.com/coins/images/1/large/bitcoin.png?1696501400) | BTC    | Bitcoin    | ₹4,113,126.00 | ₹4,142,473.50 | ₹4,083,778.50 | ₹1,437.27 | ₹200.00 | ₹1,237.27 | 1.24% |
-| ![](https://coin-images.coingecko.com/coins/images/279/large/ethereum.png?1696501628) | ETH    | Ethereum   | ₹131,392.00 | ₹132,897.55 | ₹129,886.45 | ₹2,318.26 | ₹200.00 | ₹2,118.26 | 2.12% |
-| ![](https://coin-images.coingecko.com/coins/images/4128/large/solana.png?1718769756) | SOL    | Solana     | ₹5,114.70 | ₹5,160.72 | ₹5,068.68 | ₹1,816.04 | ₹200.00 | ₹1,616.04 | 1.62% |
-| ![](https://coin-images.coingecko.com/coins/images/1094/large/photo_2026-04-13_09-59-16.png?1776048311) | TRX    | TRON       | ₹25.69 | ₹25.74 | ₹25.64 | ₹421.28 | ₹200.00 | ₹221.28 | 0.22% |
-| ![](https://coin-images.coingecko.com/coins/images/5/large/dogecoin.png?1696501409) | DOGE   | Dogecoin   | ₹4.22 | ₹4.26 | ₹4.18 | ₹2,010.53 | ₹200.00 | ₹1,810.53 | 1.81% |
-| ![](https://coin-images.coingecko.com/coins/images/877/large/Chainlink_Logo_500.png?1760023405) | LINK   | Chainlink  | ₹694.63 | ₹700.39 | ₹688.87 | ₹1,672.74 | ₹200.00 | ₹1,472.74 | 1.47% |
-| ![](https://coin-images.coingecko.com/coins/images/975/large/cardano.png?1696502090) | ADA    | Cardano    | ₹11.84 | ₹11.97 | ₹11.71 | ₹2,228.96 | ₹200.00 | ₹2,028.96 | 2.03% |
-| ![](https://coin-images.coingecko.com/coins/images/100/large/fmpFRHHQ_400x400.jpg?1735231350) | XLM    | Stellar    | ₹10.94 | ₹11.05 | ₹10.83 | ₹2,022.07 | ₹200.00 | ₹1,822.07 | 1.82% |
-| ![](https://coin-images.coingecko.com/coins/images/2/large/litecoin.png?1696501400) | LTC    | Litecoin   | ₹3,769.88 | ₹3,801.44 | ₹3,738.32 | ₹1,688.46 | ₹200.00 | ₹1,488.46 | 1.49% |
-| ![](https://coin-images.coingecko.com/coins/images/12559/large/Avalanche_Circle_RedWhite_Trans.png?1696512369) | AVAX   | Avalanche  | ₹544.34 | ₹548.17 | ₹540.51 | ₹1,416.43 | ₹200.00 | ₹1,216.43 | 1.22% |
-| ![](https://coin-images.coingecko.com/coins/images/12504/large/uniswap-logo.png?1720676669) | UNI    | Uniswap    | ₹367.54 | ₹370.82 | ₹364.26 | ₹1,801.19 | ₹200.00 | ₹1,601.19 | 1.60% |
-| ![](https://coin-images.coingecko.com/coins/images/11939/large/shiba.png?1696511800) | SHIB   | Shiba Inu  | ₹0.00 | ₹0.00 | ₹0.00 | ₹1,548.79 | ₹200.00 | ₹1,348.79 | 1.35% |
-| ![](https://coin-images.coingecko.com/coins/images/29850/large/pepe-token.jpeg?1696528776) | PEPE   | Pepe       | ₹0.00 | ₹0.00 | ₹0.00 | ₹1,969.86 | ₹200.00 | ₹1,769.86 | 1.77% |
-| ![](https://coin-images.coingecko.com/coins/images/12171/large/polkadot.jpg?1766533446) | DOT    | Polkadot   | ₹53.54 | ₹54.19 | ₹52.89 | ₹2,450.28 | ₹200.00 | ₹2,250.28 | 2.25% |
-| ![](https://coin-images.coingecko.com/coins/images/16547/large/arb.jpg?1721358242) | ARB    | Arbitrum   | ₹9.71 | ₹9.82 | ₹9.60 | ₹2,217.94 | ₹200.00 | ₹2,017.94 | 2.02% |
-| ![](https://coin-images.coingecko.com/coins/images/30980/large/MNT_Token_Logo.png?1765516974) | MNT    | Mantle     | ₹18.22 | ₹18.80 | ₹17.64 | ₹6,564.25 | ₹200.00 | ₹6,364.25 | 6.36% |
-| ![](https://coin-images.coingecko.com/coins/images/25751/large/kaspa-icon-exchanges.png?1696524837) | KAS    | Kaspa      | ₹2.02 | ₹2.04 | ₹2.00 | ₹1,798.20 | ₹200.00 | ₹1,598.20 | 1.60% |
-| ![](https://coin-images.coingecko.com/coins/images/11636/large/rndr.png?1696511529) | RENDER | Render     | ₹96.22 | ₹97.17 | ₹95.27 | ₹1,990.09 | ₹200.00 | ₹1,790.09 | 1.79% |
-| ![](https://coin-images.coingecko.com/coins/images/26455/large/Aptos-Network-Profile-Picture_%281%29.png?1788259511) | APT    | Aptos      | ₹31.91 | ₹32.32 | ₹31.50 | ₹2,619.26 | ₹200.00 | ₹2,419.26 | 2.42% |
-| ![](https://coin-images.coingecko.com/coins/images/13397/large/Graph_Token.png?1696513159) | GRT    | The Graph  | ₹1.31 | ₹1.32 | ₹1.30 | ₹1,616.01 | ₹200.00 | ₹1,416.01 | 1.42% |
+| ![](https://coin-images.coingecko.com/coins/images/1/large/bitcoin.png?1696501400) | BTC    | Bitcoin    | ₹4,105,257.00 | ₹4,136,216.85 | ₹4,074,297.15 | ₹1,519.76 | ₹200.00 | ₹1,319.76 | 1.32% |
+| ![](https://coin-images.coingecko.com/coins/images/279/large/ethereum.png?1696501628) | ETH    | Ethereum   | ₹132,928.00 | ₹134,113.45 | ₹131,742.55 | ₹1,799.65 | ₹200.00 | ₹1,599.65 | 1.60% |
+| ![](https://coin-images.coingecko.com/coins/images/4128/large/solana.png?1718769756) | SOL    | Solana     | ₹5,101.01 | ₹5,150.68 | ₹5,051.34 | ₹1,966.47 | ₹200.00 | ₹1,766.47 | 1.77% |
+| ![](https://coin-images.coingecko.com/coins/images/1094/large/photo_2026-04-13_09-59-16.png?1776048311) | TRX    | TRON       | ₹25.97 | ₹26.02 | ₹25.92 | ₹370.34 | ₹200.00 | ₹170.34 | 0.17% |
+| ![](https://coin-images.coingecko.com/coins/images/5/large/dogecoin.png?1696501409) | DOGE   | Dogecoin   | ₹4.23 | ₹4.26 | ₹4.20 | ₹1,644.62 | ₹200.00 | ₹1,444.62 | 1.44% |
+| ![](https://coin-images.coingecko.com/coins/images/877/large/Chainlink_Logo_500.png?1760023405) | LINK   | Chainlink  | ₹698.02 | ₹701.31 | ₹694.73 | ₹946.99 | ₹200.00 | ₹746.99 | 0.75% |
+| ![](https://coin-images.coingecko.com/coins/images/975/large/cardano.png?1696502090) | ADA    | Cardano    | ₹11.67 | ₹11.74 | ₹11.60 | ₹1,293.66 | ₹200.00 | ₹1,093.66 | 1.09% |
+| ![](https://coin-images.coingecko.com/coins/images/100/large/fmpFRHHQ_400x400.jpg?1735231350) | XLM    | Stellar    | ₹10.78 | ₹10.88 | ₹10.68 | ₹1,853.76 | ₹200.00 | ₹1,653.76 | 1.65% |
+| ![](https://coin-images.coingecko.com/coins/images/2/large/litecoin.png?1696501400) | LTC    | Litecoin   | ₹3,748.68 | ₹3,773.78 | ₹3,723.58 | ₹1,348.06 | ₹200.00 | ₹1,148.06 | 1.15% |
+| ![](https://coin-images.coingecko.com/coins/images/12559/large/Avalanche_Circle_RedWhite_Trans.png?1696512369) | AVAX   | Avalanche  | ₹541.98 | ₹545.00 | ₹538.96 | ₹1,121.61 | ₹200.00 | ₹921.61 | 0.92% |
+| ![](https://coin-images.coingecko.com/coins/images/12504/large/uniswap-logo.png?1720676669) | UNI    | Uniswap    | ₹369.67 | ₹372.62 | ₹366.72 | ₹1,609.13 | ₹200.00 | ₹1,409.13 | 1.41% |
+| ![](https://coin-images.coingecko.com/coins/images/11939/large/shiba.png?1696511800) | SHIB   | Shiba Inu  | ₹0.00 | ₹0.00 | ₹0.00 | ₹1,330.29 | ₹200.00 | ₹1,130.29 | 1.13% |
+| ![](https://coin-images.coingecko.com/coins/images/29850/large/pepe-token.jpeg?1696528776) | PEPE   | Pepe       | ₹0.00 | ₹0.00 | ₹0.00 | ₹1,675.19 | ₹200.00 | ₹1,475.19 | 1.48% |
+| ![](https://coin-images.coingecko.com/coins/images/12171/large/polkadot.jpg?1766533446) | DOT    | Polkadot   | ₹51.97 | ₹52.33 | ₹51.61 | ₹1,400.93 | ₹200.00 | ₹1,200.93 | 1.20% |
+| ![](https://coin-images.coingecko.com/coins/images/16547/large/arb.jpg?1721358242) | ARB    | Arbitrum   | ₹9.56 | ₹9.63 | ₹9.49 | ₹1,485.85 | ₹200.00 | ₹1,285.85 | 1.29% |
+| ![](https://coin-images.coingecko.com/coins/images/30980/large/MNT_Token_Logo.png?1765516974) | MNT    | Mantle     | ₹17.56 | ₹18.14 | ₹16.98 | ₹6,819.39 | ₹200.00 | ₹6,619.39 | 6.62% |
+| ![](https://coin-images.coingecko.com/coins/images/25751/large/kaspa-icon-exchanges.png?1696524837) | KAS    | Kaspa      | ₹2.01 | ₹2.03 | ₹1.99 | ₹1,655.38 | ₹200.00 | ₹1,455.38 | 1.46% |
+| ![](https://coin-images.coingecko.com/coins/images/11636/large/rndr.png?1696511529) | RENDER | Render     | ₹94.94 | ₹95.60 | ₹94.28 | ₹1,409.70 | ₹200.00 | ₹1,209.70 | 1.21% |
+| ![](https://coin-images.coingecko.com/coins/images/26455/large/Aptos-Network-Profile-Picture_%281%29.png?1788259511) | APT    | Aptos      | ₹31.55 | ₹31.82 | ₹31.28 | ₹1,697.33 | ₹200.00 | ₹1,497.33 | 1.50% |
+| ![](https://coin-images.coingecko.com/coins/images/13397/large/Graph_Token.png?1696513159) | GRT    | The Graph  | ₹1.30 | ₹1.31 | ₹1.29 | ₹1,160.54 | ₹200.00 | ₹960.54 | 0.96% |
